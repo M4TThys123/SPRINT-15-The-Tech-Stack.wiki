@@ -1,3 +1,40 @@
 Feature list
 Codeconventies
 Bestpractices voor React
+# Bestpractises
+
+- Returnen van een leeg html element
+
+```
+function App() {
+  return (
+    <>
+      <Title />
+      <Modal />
+    </>
+  );
+}
+```
+
+- Gebruik maken van `<Modal />` ipv `<Modal></Modal>`
+- Snel navigeren naar een file door `cmd` + `click` op een verwijzing naar een map.
+
+```jsx
+import "./App.css";
+```
+
+- Uitzetten van `<React.StrictMode>` in `$src/index.js`, zodat een props functie niet onnodig vaak. Als je extreme errors moet debunken kan je hem aanzetten.
+
+```jsx
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
+```
+
+- Bij een onClick functie geen gebruik maken van de (), maar zo: `onClick={deleteTodo}` Anders voert hij de functie al uit
+- Als je parameter wilt mee geven dan zet je een callback functie in de onClick.
+    
+    `onClick={() **=>** deleteTodo(1)}`
