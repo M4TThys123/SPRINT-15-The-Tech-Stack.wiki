@@ -1,10 +1,26 @@
-Feature list
-Codeconventies
-Bestpractices voor React
-# Bestpractises
+# Feature list
 
+
+# Coding conventies
+### GIT
+* Goeie commit messages (gebruik hierbij ook gitmoji: https://gitmoji.dev/). 
+* Bij het het oplossen van een issue deze verwijzen in de commit message.
+
+### HTML
+* Semantische HTML opstelling.
+* Geen lege ALT Tags.
+* Gebruik maken van Blocks, Elements and Modifiers (BEM)
+
+### CSS
+* Geen @imports gebruiken voor het inladen van fonts.
+
+### JS
+* Gebruik const als er een variable is die niet wordt veranderd.
+* Gebruik alleen let waar nodig.
+
+
+# Bestpractises voor React
 - Returnen van een leeg html element
-
 ```
 function App() {
   return (
