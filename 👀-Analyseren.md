@@ -62,3 +62,5 @@ root.render(
 - Als je parameter wilt mee geven dan zet je een callback functie in de onClick.
     
     `onClick={() **=>** deleteTodo(1)}`
+
+[🎨 Ontwerpen](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/wiki/%F0%9F%8E%A8-Ontwerpen)
