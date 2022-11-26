@@ -55,7 +55,7 @@ function Todo({ **title**, **pargraph** }) {
   );
 }
 ```
+![props](https://user-images.githubusercontent.com/70703948/204093311-e60a060b-e810-4bd9-ba5b-42c67b9c72b3.png)
 
-![Schermafbeelding 2022-10-25 om 17.04.18.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/95c87e3c-6da6-4c8c-b2ca-693ea97e9e3c/Schermafbeelding_2022-10-25_om_17.04.18.png)
 
 [⚙️ Integreren](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/wiki/%E2%9A%99%EF%B8%8F-Integreren)
