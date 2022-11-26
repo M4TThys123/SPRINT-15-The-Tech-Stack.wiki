@@ -1,0 +1,3 @@
+Feature list
+Codeconventies
+Bestpractices voor React
