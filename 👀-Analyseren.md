@@ -1,12 +1,10 @@
 # Waarom gebruiken ik React
 React is  een JavaScript library voor het bouwen van user interfaces.
-
-Waarom gebruiken we react
-
 - Makkelijk om te gebruiken (goede dev experience
 - onderhoudbaar
 - schaalbaar voor grotere projecten met teams
 - **Populairste frontend Framework**
+- Veel documentatie en goede  tutorials
 
 # Feature list
 
