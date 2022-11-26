@@ -1,12 +1,12 @@
-## Welkom bij The Tech Stack wiki!
-### 🧭 Navigeer door deze wiki heen.
+### Welkom bij The Tech Stack wiki!
+🧭 Navigeer door deze wiki heen.
 * [👀 Analyseren]()
 * [🎨 Ontwerpen]()
 * [🔨 Bouwen]()
 * [⚙️ Intergreren]()
 * [✨ Testen]()
 
-### 🧭 Navigeer door deze repository heen.
+🧭 Navigeer door deze repository heen.
 * [💻 Code]()
 * [🛑 Issues]()
 * [📕 Project-Board]()
