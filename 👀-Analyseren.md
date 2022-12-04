@@ -1,6 +1,9 @@
+Deze opdracht heb ik gemaakt in `React` + `Prismic.io` gekozen als mijn Tech-Stack.
+Mijn onderzoek kun je vinden in de [✨ Justify Your Techstack: deeltaak](https://github.com/M4TThys123/SPRINT-15-Justify-Your-Tech-Stack/wiki)
+
 # Waarom gebruiken ik React
 React is  een JavaScript library voor het bouwen van user interfaces.
-- Makkelijk om te gebruiken (goede dev experience
+- Makkelijk om te gebruiken (goede dev experience)
 - onderhoudbaar
 - schaalbaar voor grotere projecten met teams
 - **Populairste frontend Framework**
