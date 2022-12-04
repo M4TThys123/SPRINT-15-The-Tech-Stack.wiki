@@ -348,6 +348,6 @@ export default App;
 <img width="820" alt="Schermafbeelding 2022-11-30 om 13 30 44" src="https://user-images.githubusercontent.com/70703948/204796946-0dc02498-1eb1-4858-a418-5809975f3fb6.png">
 
 ## 🛑 Routing in React [#11](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/11) 
-
+## 🛑 API Fetch [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
 
 [⚙️ Integreren](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/wiki/%E2%9A%99%EF%B8%8F-Integreren)
