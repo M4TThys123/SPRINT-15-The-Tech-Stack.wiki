@@ -278,9 +278,76 @@ function Todo({ **title**, **pargraph** }) {
 ```
 ![props](https://user-images.githubusercontent.com/70703948/204093311-e60a060b-e810-4bd9-ba5b-42c67b9c72b3.png)
 
-## 🛑 Using props [#9](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/9) 
-## 🛑 Using props [#9](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/9) 
-## 🛑 Using props [#9](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/9) 
+## 🛑 Make `Event Handlers` [#9](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/9) 
+## onClick
+```jsx
+          <button
+            className="btn btn__cancel"
+            onClick={() => {
+              console.log("Annuleren");
+            }}
+          >Annuleren</button>
+
+          <button
+            className="btn btn__primary"
+            onClick={() => {
+              console.log("Bevestigen");
+            }}
+          >Bevestigen</button>
+```
+Met deze code console log ik de 2 knoppen.
+
+![Schermafbeelding 2022-11-27 om 21 06 16](https://user-images.githubusercontent.com/70703948/204157365-1f16a211-83f2-4990-aea8-7cf8dddacaaa.png)
+Hier zie je dat in de terminal
+
+## Best practice
+```jsx
+<button onClick={() => setShowModal(true)}>
+```
+Het is erg semantisch om een callback functie in een onclick event handler te schrijven, daarom is het beter om deze functie apart te schrijven en 
+
+## 🛑 React hooks [#10](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/10) 
+## useState
+Is de manier waarop we variable definiëren in React.  `useState` is super OP, omdat elke keer als de variable verandert, wordt de pagina opnieuw gerenderd.
+
+## Conditional rendering
+Het renderen van een component wanneer een specifieke conditie wordt  geaccepteerd.
+```jsx
+function App() {
+	let isModalOpen  = false;
+	
+	return (
+		{isModalOpen ? <Modal title="Are you sure?" /> : null}
+		{isModalOpen ? <Modal title="Are you sure?" /> : <></>}
+		{isModalOpen && <Modal title="Are you sure?" />} // afkorting
+	)
+}
+```
+Zolang de `isModalOpen` een waarde heeft van `true` zal je hem zien en als deze `false` is. Zie je hem niet.
+
+In react wordt een `boolean` met de waarde van `false` niet gerenderd.
+
+## Toggle modal
+```jsx
+import React, { useState} from "react";
+
+function App() {
+  const [showModal, setShowModal] = useState(false) 
+  
+return (
+    <>
+      <div>
+        <button onClick={() => setShowModal(true)}>Add todo</button>
+      </div>
+		</>
+  );
+}
+
+export default App;
+```
+<img width="820" alt="Schermafbeelding 2022-11-30 om 13 30 44" src="https://user-images.githubusercontent.com/70703948/204796946-0dc02498-1eb1-4858-a418-5809975f3fb6.png">
+
+## 🛑 Routing in React [#11](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/11) 
 
 
 [⚙️ Integreren](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/wiki/%E2%9A%99%EF%B8%8F-Integreren)
