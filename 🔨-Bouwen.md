@@ -40,7 +40,7 @@ Waarom gebruiken we Reusable Components? → zorgt voor minder gedupliceerde cod
 - Maken van een component
 - Gebruik maken van een component
 
-🛑 Create a component [#2](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/2)
+## 🛑 Create a component [#2](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/2)
 ### Maken van een component
 Je maakt een map components aan en daar stop je een jsx file in.
 
@@ -64,6 +64,8 @@ function Nav() {
 
 export default Nav
 ```
+## 🛑 Use a component [#3](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/3)
+
 
 # Props
 Props helpen om componenten dynamisch te maken.  Zorgt voor controle over de data in het component.
