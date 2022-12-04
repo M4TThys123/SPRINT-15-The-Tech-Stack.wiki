@@ -65,6 +65,42 @@ function Nav() {
 export default Nav
 ```
 ## 🛑 Use a component [#3](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/3)
+### Gebruik maken van een component
+`$src/app.jsx`
+1. **Importeren van functie.**
+    - `import Todo from './components/Todo'`
+2. Gebruiken van component
+    - `<Todo />` of `<Todo></Todo>`
+```jsx
+import './App.css';
+import Nav from './components/Nav';
+
+function App() {
+  return (
+    <>
+      <Nav />
+    </>
+  );
+}
+
+export default App;
+```
+## 🛑 Create a stylesheet (`App.css`) [#4](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/4) 
+- [x] Added old styling from [Sprint 14](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/blob/main/static/style.css)
+![Schermafbeelding 2022-11-26 om 13 50 28](https://user-images.githubusercontent.com/70703948/204089829-4cb7d2c9-6faf-46f4-9dfb-ff24597fdf55.png)
+
+## Classes
+Wanneer je een class wilt geven in een `.jsx` file. Dan gebruik je 
+`className="div"` i.p.v.  `class="div"`
+```jsx
+function App() {
+  return (
+   <div className="div"> </div>
+  );
+}
+```
+
+
 
 
 # Props
