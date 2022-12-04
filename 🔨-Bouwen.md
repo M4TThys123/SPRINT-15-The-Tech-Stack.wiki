@@ -166,6 +166,70 @@ function Modal({title}) {
 # Props
 Props helpen om componenten dynamisch te maken.  Zorgt voor controle over de data in het component.
 
+## 🛑 Creating props [#6](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/6) 
+### Maken van een prop
+
+- Stop de property name en value in het component `<Todo />`
+- Als je een nummer wilt toevoegen dan zet je deze in `{ nummer }`
+
+```jsx
+<Todo propName="Prop Value"/>
+<Todo propName={1}/>
+```
+## 🛑 Using props [#8](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/8) 
+### Gebruik maken van een prop
+
+- Stop de props in de parameter van de functie.
+
+```jsx
+function Todo({ propName }) {
+	...
+}
+```
+
+- Gebruiken van props
+
+```jsx
+function Todo({ propName }) {
+	Return <div>{ propName }</div>
+}
+```
+
+- Wanneer je de props functie console.logt zie je dat de functie meerder keer word gecallt, dat komt door de striktmode.
+- Schakel striktmode uit. Anders voert hij een functie mee keer uit dan nodig
+
+ `$src/app.jsx`
+
+```jsx
+<Todo title="Sprint 14 afronden"/>
+// Als je een ander type als een string wilt gebruiken
+<Todo title={3}/>
+```
+
+`$src/components/Todo.jsx`
+
+```jsx
+function Todo(props) {
+    console.log(props.title)
+  return (
+    <div className='todo'>
+      <h2>{ props.title }</h2>
+      <button>Delete</button>
+    </div>
+  );
+} 
+
+// Tussen curly brackets is better practice
+function Todo({ title }) {
+  return (
+    <div className='todo'>
+      <h2>{ title }</h2>
+      <button>Delete</button>
+    </div>
+  );
+}
+```
+
 ## Meerdere props
 
 - vul de property name en value in
@@ -213,6 +277,10 @@ function Todo({ **title**, **pargraph** }) {
 }
 ```
 ![props](https://user-images.githubusercontent.com/70703948/204093311-e60a060b-e810-4bd9-ba5b-42c67b9c72b3.png)
+
+## 🛑 Using props [#9](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/9) 
+## 🛑 Using props [#9](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/9) 
+## 🛑 Using props [#9](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/9) 
 
 
 [⚙️ Integreren](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/wiki/%E2%9A%99%EF%B8%8F-Integreren)
