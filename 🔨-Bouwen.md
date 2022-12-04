@@ -1,4 +1,4 @@
-## Create a React App [#1](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/1)
+## 🛑 Create a React App [#1](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/1)
 ### React opzetten
 ```css
 npx create-react-app naam
@@ -39,6 +39,31 @@ Waarom gebruiken we Reusable Components? → zorgt voor minder gedupliceerde cod
 ## Twee delen van een component
 - Maken van een component
 - Gebruik maken van een component
+
+🛑 Create a component [#2](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/2)
+### Maken van een component
+Je maakt een map components aan en daar stop je een jsx file in.
+
+1. **Maak een jsx bestand aan in de components map.**
+    - `$src/components/Nav.jsx`
+2. **In dit bestand maak je een functie aan**
+    - `function Nav() { }` de nav moet beginnen met een capital
+3. **In deze functie, return je was jsx.**
+    - `function Nav() {
+        return <div>Nav</div>
+    }`
+4. Exporteer de function
+    - `export default Nav`
+
+```jsx
+function Nav() {
+    return (
+        <div>Nav</div>
+    )
+}
+
+export default Nav
+```
 
 # Props
 Props helpen om componenten dynamisch te maken.  Zorgt voor controle over de data in het component.
