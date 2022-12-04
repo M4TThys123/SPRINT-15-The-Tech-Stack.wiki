@@ -1,3 +1,37 @@
+## Create a React App [#1](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/1)
+### React opzetten
+```css
+npx create-react-app naam
+npm start
+```
+Maak van de App.js een App.jsx file, dat zorgt ervoor dat je html code geformatteerd kan worden.
+
+### Exporteren van een function
+Doe je doormiddel van een export van de functie en een import met 
+
+`$src/app.jsx`
+```jsx
+function App() {
+  return (
+    <div className="App">
+      <header className="App-header">
+        <h1>Mijn naam is Matthijs</h1>
+      </header>
+    </div>
+  );
+}
+export default App;
+```
+
+`$src/index.js`
+```jsx
+import App from './App';
+
+// StrictMode uitztten 
+root.render(
+    <**App** /> 
+);
+```
 
 # Components
 Waarom gebruiken we Reusable Components? → zorgt voor minder gedupliceerde code en maakt de code schooner.
