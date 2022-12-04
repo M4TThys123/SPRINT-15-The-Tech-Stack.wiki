@@ -100,6 +100,66 @@ function App() {
 }
 ```
 
+## 🛑 Create a dynamic modal [#5](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/5) 
+### Maken van een component
+Ik heb een `Modal.jsx` gemaakt in de components folder, daarnaast heb ik de styling in een apart css bestand gezet `Modal.css`.
+
+```jsx
+import './Modal.css'
+
+function Modal() {
+  return (
+    <div>
+      <div className="modal">
+        <p className="modal__title">Weet je het zeker?</p>
+        <div className="modal__buttons">
+          <button className="btn btn__cancel">Annuleren</button>
+          <button className="btn btn__primary">Bevestigen</button>
+        </div>
+      </div>
+      <div className="backdrop" />
+    </div>
+  );
+}
+export default Modal;
+```
+
+### Gebruiken van de component
+```jsx
+import Modal from './components/Modal';
+
+function App() {
+  return (
+    <>
+      <Modal />
+    </>
+  );
+}
+```
+![Schermafbeelding 2022-11-26 om 14 06 55](https://user-images.githubusercontent.com/70703948/204090512-64a3091a-219b-441b-843a-79dd840a43cc.png)
+
+![Schermafbeelding 2022-12-04 om 17 05 44](https://user-images.githubusercontent.com/70703948/205501823-b1328e9b-6a80-4644-a2a1-129ac59c3635.png)
+
+### Prop toegevoegd aan het model
+`App.jsx`
+```jsx
+function App() {
+  return (
+    <>
+      <Modal title="Weet je het zeker?"/>
+    </>
+  );
+}
+```
+
+`Modal.jsx`
+```jsx
+function Modal({title}) {
+  return (
+        <p className="modal__title">{title}</p>
+   )
+}
+```
 
 
 
