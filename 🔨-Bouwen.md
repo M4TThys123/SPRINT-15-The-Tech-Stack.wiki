@@ -1,6 +1,6 @@
 ## 🛑 Create a React App [#1](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/1)
 ### React opzetten
-```css
+```bash
 npx create-react-app naam
 npm start
 ```
