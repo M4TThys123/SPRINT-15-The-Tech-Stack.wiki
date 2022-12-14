@@ -423,9 +423,92 @@ Nu uitvoeren.
 ```bash
 npm start
 ```
+![Schermafbeelding 2022-12-14 om 16 09 43](https://user-images.githubusercontent.com/70703948/207632873-eb124f6d-e20d-4903-8dcd-e45d019f4883.png)
 
-## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
-## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
+
+## 🛑 Fetch Data [#17](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/17)
+### Perform a query
+De Prismic-integratie biedt hooks voor query's, die automatisch gebruikmaken van de client die is geregistreerd in `<PrismicProvider>`.
+
+```jsx
+import { PrismicRichText, useFirstPrismicDocument } from '@prismicio/react'
+
+function App() {
+  const [document] = useFirstPrismicDocument()
+
+  return (
+    <div>
+      {document && (
+        <PrismicRichText field={document.data.example_rich_text} />
+      )}
+    </div>
+  )
+}
+```
+
+### Console loggen van data 
+```jsx
+import { PrismicRichText, useFirstPrismicDocument } from '@prismicio/react'
+
+function App() {
+  const [document] = useFirstPrismicDocument()
+  console.log(document)
+}
+
+export default App;
+```
+#### DevTools
+![Schermafbeelding 2022-12-13 om 17 33 15](https://user-images.githubusercontent.com/70703948/207390328-6aaa23d9-f047-4418-86c5-5520a9d9efc6.png)
+
+![Schermafbeelding 2022-12-14 om 16 10 58](https://user-images.githubusercontent.com/70703948/207633075-fe4959ef-757a-4244-ab83-dd21d1d993c5.png)
+ 
+## 🛑 Render Data [#18](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/18) 
+
+- [x] Render a `rich text`
+- [x] Render a `image`
+
+```jsx
+import {
+  PrismicRichText,
+  useFirstPrismicDocument,
+  PrismicImage,
+} from "@prismicio/react";
+
+function App() {
+  const [document] = useFirstPrismicDocument();
+
+  return (
+    <div>
+      {document && <PrismicRichText field={document.data.hompage_heading} />}
+
+      {document && <PrismicImage field={document.data.homepage__header__img} />}
+    </div>
+  );
+}
+
+export default App;
+
+```
+
+### Render the title (`key text`)
+
+### Render homepage__header--img (`image`)
+
+### Render home__text (`rich text`)
+```jsx
+function App() {
+  return (
+    <div>
+      {document && <PrismicRichText field={document.data.test} />}
+    </div>
+  );
+```
+
+### Render home__image (`image`)
+
+#### Resultaat
+![Schermafbeelding 2022-12-14 om 16 02 45](https://user-images.githubusercontent.com/70703948/207631256-4224b4bb-97ce-427f-b56f-4dea21422ee9.png)
+
 ## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
 ## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
 
