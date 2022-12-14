@@ -351,7 +351,78 @@ export default App;
 Staat nog op de backlog
 
 ## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
+### Install Prismic packages
+```bash
+npm install @prismicio/react @prismicio/client
+```
+* `@prismicio/react`  helpt bij het weergeven van inhoud van Prismic.
+* `@prismicio/client` helpt bij het ophalen van inhoud van de Prismic API.
 
+### Create an API client
+Een Prismic API-client is een object dat methoden bevat voor het opvragen van de Prismic API.
+
+Maak een `prismic.js` file aan in de map `/src` zodat je componenten toegang hebben.
+
+`/src/prismic.js`
+```javascript
+import * as prismic from '@prismicio/client'
+
+// Fill in your repository name
+export const repositoryName = 'your-repo-name'
+
+export const client = prismic.createClient(repositoryName, {
+  // If your repository is private, add an access token
+  accessToken: '',
+
+  // This defines how you will structure URL paths in your project.
+  // Update the types to match the Custom Types in your project, and edit
+  // the paths to match the routing in your project.
+  //
+  // If you are not using a router in your project, you can change this
+  // to an empty array or remove the option entirely.
+  routes: [
+    {
+      type: 'homepage',
+      path: '/',
+    },
+  ],
+})
+```
+Je moet de volgende dingen aanpassen:
+* Verander de repositoryName
+* Voeg een toegangstoken toe als je die hebt.
+* Werk de routes bij zodat ze overeenkomen met de aangepaste typen in uw repository. Als uw app geen router gebruikt, kunt u de optie routes helemaal weglaten.
+
+### Register the API client
+Om de API-client te gebruiken, moet je deze registreren in de app's entry point.
+- In React staat dit in `/src/index.js`.
+- Bij Vite staat dit in `/src/main.js`.
+
+Zet `<PrismicProvider>` rond de `<App />` en voeg de client toe, zoals hieronder. Update het pad naar de client als u deze een andere naam heeft gegeven dan /src/prismic.js.
+
+```javascript
+import React from 'react'
+import ReactDOM from 'react-dom'
+
+import './index.css'
+import App from './App'
+
+import { PrismicProvider } from '@prismicio/react'
+import { client } from './prismic'
+
+ReactDOM.render(
+  <React.StrictMode>
+    <PrismicProvider client={client}>
+      <App />
+    </PrismicProvider>
+  </React.StrictMode>,
+  document.getElementById('root')
+)
+```
+Nu uitvoeren.
+```bash
+npm start
+```
 
 ## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
 ## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
