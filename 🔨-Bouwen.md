@@ -509,7 +509,47 @@ function App() {
 #### Resultaat
 ![Schermafbeelding 2022-12-14 om 16 02 45](https://user-images.githubusercontent.com/70703948/207631256-4224b4bb-97ce-427f-b56f-4dea21422ee9.png)
 
-## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
-## 🛑 Set up Prismic [#12](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/12) 
+## 🛑 Emitting Events [#16](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/issues/16) 
+![Schermafbeelding 2022-12-08 om 12 39 52](https://user-images.githubusercontent.com/70703948/206437622-d79b9205-a669-4482-a052-bb0359f6852d.png)
+Je wilt dat je `Parent` alle logica regelt, de `Child` componenten zijn er alleen om content de displayen.
+
+1. In je `Parent` komt je functie
+2. Je moet deze mee geven als props aan je `Child`
+3. Je moet deze accepteren als prop in je `Child`
+4. Moet je hem uitvoeren
+
+![Schermafbeelding 2022-12-08 om 12 42 45](https://user-images.githubusercontent.com/70703948/206438145-fd886aee-c1cc-4b9a-abe4-f84075e642be.png)
+
+`parent.jsx`
+```jsx
+function App() {
+  function clickedFunction () {
+    console.log('Parent wordt genotificeerd')
+  }
+  return(
+    <EmitEvent prop={clickedFunction}/>
+    )
+```
+
+`EmitEvents.jsx`
+```jsx
+function EmitEvent ({prop}) {
+    return(
+        <div>
+            <h1>EmitEvent</h1>
+            <button onClick={prop}>Child Button</button>
+        </div>
+    )
+}
+
+export default EmitEvent 
+```
+
+`Console`
+
+![Schermafbeelding 2022-12-08 om 13 20 54](https://user-images.githubusercontent.com/70703948/206445099-5f5af8d9-6c58-4e05-a5e5-39931ec55e86.png)
+
+
+
 
 [⚙️ Integreren](https://github.com/M4TThys123/SPRINT-15-The-Tech-Stack/wiki/%E2%9A%99%EF%B8%8F-Integreren)
