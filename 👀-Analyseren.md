@@ -16,6 +16,7 @@ React is  een JavaScript library voor het bouwen van user interfaces.
 ### GIT
 * Goeie commit messages (gebruik hierbij ook gitmoji: https://gitmoji.dev/). 
 * Bij het het oplossen van een issue deze verwijzen in de commit message.
+* Documentatie schrijven in de comments op GitHub
 
 ### HTML
 * Semantische HTML opstelling.
@@ -28,6 +29,9 @@ React is  een JavaScript library voor het bouwen van user interfaces.
 ### JS
 * Gebruik const als er een variable is die niet wordt veranderd.
 * Gebruik alleen let waar nodig.
+
+### JS
+* Geen bevruik maken van een `-` in de benaming, dat zorgt ervoor dat het renderen van de API data niet lukt.
 
 
 # Bestpractises voor React
