@@ -30,7 +30,7 @@ React is  een JavaScript library voor het bouwen van user interfaces.
 * Gebruik const als er een variable is die niet wordt veranderd.
 * Gebruik alleen let waar nodig.
 
-### JS
+### Prismic.io
 * Geen bevruik maken van een `-` in de benaming, dat zorgt ervoor dat het renderen van de API data niet lukt.
 
 
